@@ -1,11 +1,11 @@
 import { createBrowserRouter , RouterProvider } from 'react-router-dom'
-import Home from '../conponts/Home/Home'
-import Navbar from '../conponts/Navbar/Navbar'
+import Home from '../components/Home/Home'
+import Navbar from '../components/Navbar/Navbar'
 import './App.css'
-import Layout from '../conponts/Layout/Layout'
-import Contact from '../conponts/Contact/Contact'
-import Portfolio from '../conponts/Portfoilo/Portfolio'
-import About from '../conponts/About/About'
+import Layout from '../components/Layout/Layout'
+import Contact from '../components/Contact/Contact'
+import Portfolio from '../components/Portfoilo/Portfolio'
+import About from '../components/About/About'
 
 
 
