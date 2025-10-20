@@ -4,7 +4,7 @@ import Navbar from '../components/Navbar/Navbar'
 import './App.css'
 import Layout from '../components/Layout/Layout'
 import Contact from '../components/Contact/Contact'
-import Portfolio from '../components/Portfoilo/Portfolio'
+import Portfolio from '../components/Portfolio/Portfolio'
 import About from '../components/About/About'
 
 
