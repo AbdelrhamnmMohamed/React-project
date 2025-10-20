@@ -1,0 +1,21 @@
+.footer{
+    background-color: var(--second-color);
+}
+.social-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 45px;
+  height: 45px;
+  border: 2px solid white;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+}
+
+.social-icon:hover {
+  background-color: white;
+  color: #2c3e50;
+}
+.copy{
+    background-color: var(--second-color-alt);
+}

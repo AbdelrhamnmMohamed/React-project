@@ -1,0 +1,17 @@
+.empt-div{
+    height: 5px;
+    width: 100px;
+    background-color: var(--second-color);
+    border-radius: 12%;
+    -webkit-border-radius: 12%;
+    -moz-border-radius: 12%;
+    -ms-border-radius: 12%;
+    -o-border-radius: 12%;
+}
+.btn{
+    background-color: var(--main-color);
+    color: white;
+}
+.contact{
+    color: var(--second-color);
+}

@@ -1,0 +1,16 @@
+.page-color{
+    background-color: var(  --main-color);
+}
+.home-img{
+    width: 250px;
+}
+.empty-div{
+    height: 5px;
+    width: 100px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 12%;
+    -webkit-border-radius: 12%;
+    -moz-border-radius: 12%;
+    -ms-border-radius: 12%;
+    -o-border-radius: 12%;
+}
